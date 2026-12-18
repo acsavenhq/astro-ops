@@ -21,5 +21,8 @@
     "@acsaven/astro-ops": "^0.2.2",
     "astro": "^7.2.2",
     "lighthouse": "^13.4.1"
+  },
+  "overrides": {
+    "css-what": "^8.1.0"
   }
 }
