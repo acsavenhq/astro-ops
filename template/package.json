@@ -23,6 +23,7 @@
     "lighthouse": "^13.4.1"
   },
   "overrides": {
-    "css-what": "^8.1.0"
+    "css-what": "^8.1.0",
+    "css-select": "^7.0.0"
   }
 }
